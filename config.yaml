@@ -1,0 +1,11 @@
+# One config file for the whole project. Fill in your key below.
+
+anthropic_api_key: "PASTE_YOUR_KEY_HERE"
+
+model: claude-haiku-5-5   # cheapest model -> fewer costs
+max_tokens: 300           # short answers -> fewer tokens
+
+docs_folder: data/docs    # ETL reads .txt files from here
+db_path: data/docs.db     # ETL writes chunks here (SQLite)
+chunk_size: 400           # characters per chunk
+top_k: 2                  # chunks sent to the LLM (small = fewer tokens)
